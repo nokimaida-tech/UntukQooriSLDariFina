@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SELAMAT ULANG TAHUN QOORI </title>
+    <style>
+      body {
+        font-family: "Comic Sans MS", cursive, sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 0 20px;
+        background-image: url("https://i.pinimg.com/736x/8b/f4/57/8bf457b62b3d095650818f390206c8fb.jpg");
+        background-size: 150px 150px;
+        background-repeat: repeat;
+        background-position: center;
+        background-attachment: fixed;
+        color: #333;
+      }
+
+      h1 {
+        color: #ff1493;
+        margin-top: 30px;
+        font-size: 2em;
+        text-shadow: 1px 1px 3px white;
+      }
+
+      .message {
+        font-size: 1.1em;
+        margin: 20px auto;
+        line-height: 1.7;
+        max-width: 800px;
+        background-color: rgba(255, 240, 245, 0.95);
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .image-container {
+        margin: 30px auto;
+        max-width: 500px;
+      }
+
+      .slideshow {
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .heart {
+        position: fixed;
+        font-size: 30px;
+        animation: fly 2s linear;
+        pointer-events: none;
+      }
+
+      @keyframes fly {
+        0% {
+          bottom: 0;
+          opacity: 1;
+          transform: translateY(0);
+        }
+        100% {
+          bottom: 100%;
+          opacity: 0;
+          transform: translateY(-300px);
+        }
+      }
+
+      button {
+        background-color: #ff69b4;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        font-size: 16px;
+        border-radius: 10px;
+        cursor: pointer;
+        margin: 15px 5px;
+      }
+
+      button:hover {
+        background-color: #ff1493;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>SELAMAT ULANG TAHUN QOORI SALMAA LUTHFIYYAH😎😍❤️💕😊👋😁😉🥰🤩🎈🎈🎈🎈🎈🎉🎉🎊🎄🎀🎁🎡🎢🎪🌸❤️🎉</h1>
+
+    <div class="message">
+      <p>
+        7 Agustus 2025, pukul 13.00 WIB.<br>
+        Di waktu yang mungkin tampak sederhana, aku ingin menyampaikan sesuatu yang tidak sederhana:<br><br>
+
+        <strong>Selamat ulang tahun, Qoori🤩🌸</strong><br>
+        Meski jarak, waktu, dan kesibukan membuat kita tak lagi sering bertukar cerita, namamu tetap tinggal hangat di sudut hati—sebagai teman yang pernah (dan selalu) berarti.<br><br>
+
+        Semoga di usia yang baru ini, hidupmu dipenuhi ketenangan, keberkahan, dan keindahan yang terus tumbuh. Semoga segala yang kamu perjuangkan perlahan menemukan jalannya, dan segala yang kamu doakan menjadi nyata pada waktu terbaiknya.<br><br>
+
+        Terima kasih telah menjadi bagian dari kenangan yang indah di masa lalu, sekarang, dan inshaAllah di masa depan (mendatang).<br>
+        Hari ini, aku tak hanya mengucap selamat, tapi juga mengirim doa terbaik, dari hati yang tak pernah lupa.<br><br>
+
+        <strong>From: Fina Nurfaradila (FaRaD) 😆🙏🏻</strong>
+      </p>
+    </div>
+
+    <div class="image-container">
+      <img id="slide" class="slideshow" src="S.png" alt="Slideshow" />
+    </div>
+
+    <!-- Audio Musik -->
+    <audio id="bg-music" autoplay loop>
+      <source src="01_Brithday.mp3" type="audio/mpeg" />
+      Browser tidak mendukung audio.
+    </audio>
+
+    <!-- Tombol -->
+    <button onclick="showHearts()">💖 Kirim Peluk Virtual</button>
+    <button onclick="document.getElementById('bg-music').play()">
+      🎵 Mainkan Musik
+    </button>
+
+    <div id="hearts"></div>
+
+    <script>
+      const images = ["S.png", "S2.jpg", "S3.jpg", "S4.jpg", "S5.jpg", "S6.jpg", "S7.jpg", "S8.jpg", "S9.jpg", "S10.png" ];
+      let current = 0;
+      setInterval(() => {
+        current = (current + 1) % images.length;
+        document.getElementById("slide").src = images[current];
+      }, 3000);
+
+      function showHearts() {
+        const heartsContainer = document.getElementById("hearts");
+        for (let i = 0; i < 25; i++) {
+          const heart = document.createElement("div");
+          heart.className = "heart";
+          heart.style.left = Math.random() * 100 + "%";
+          heart.style.animationDelay = Math.random() * 1.5 + "s";
+          heart.innerText = "💖";
+          heartsContainer.appendChild(heart);
+          setTimeout(() => heart.remove(), 2000);
+        }
+      }
+    </script>
+  </body>
+</html>
